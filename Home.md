@@ -4,6 +4,13 @@ Welcome to the PhotoReader wiki!
 とりあえずのドキュメントは Wikiで書くか、、、
 
 
+[Feature](Featue)
+
+
+ 機能
+
+[text](url)
+
 
 
 ### メモリカードへのアクセス
