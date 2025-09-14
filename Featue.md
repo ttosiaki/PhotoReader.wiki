@@ -4,13 +4,15 @@
 
 ## Window design
 
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　Main frame
+                                                         Main frame
 
-    +--------------------+  +---------------+　　　　　　　.
-    | Search DCIM device |  | Select folder |
+    +--------------------+  +---------------+　　　　　　　.1st Frame
+    | <Button>           |  | <Button>
+    | Search DCIM device |  | 
+    |          |  | Select folder |  
     +--------------------+  +---------------+
 
-    +---------------------+---+    +--------------+
+    +---------------------+---+    +--------------+    .2nd 
     |  < Pulldown Menu >  | V |    | Start backup |
     +---------------------+---+    +--------------+
 
